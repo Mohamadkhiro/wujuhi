@@ -41,6 +41,19 @@
    "token": "UKirSGgjfp3cm/gr8hMSXhpq0qO5ufz+ni/3x2pXjXk=:MS4wLjA="
   },
   {
+   "id": "lantern",
+   "group": "Watches",
+   "name": "Mosque Lantern",
+   "about": "Prayer times, mosque or Dome of the Rock",
+   "image": "img/lantern_4.jpg",
+   "apk": "https://github.com/Mohamadkhiro/wujuhi/releases/download/faces/lantern_4.apk",
+   "pkg": "com.wujuhi.app.watchfacepush.lantern",
+   "version": 4,
+   "size": 4226398,
+   "sha256": "c4f27402d2e14ce0df1a0a718d03d5214a65cbe611a9d6fa61be5e074e7adaaf",
+   "token": "sdboFFpnot17g2Y8njlRroxMrjLJHYRfzGZUBssQj/c=:MS4wLjA="
+  },
+  {
    "id": "cat_black_none",
    "group": "Cats",
    "name": "Black cat",
