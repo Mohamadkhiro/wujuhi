@@ -1,0 +1,21 @@
+{
+ "app": {
+  "version": 1,
+  "url": "https://github.com/Mohamadkhiro/wujuhi/releases/download/app/wujuhi.apk"
+ },
+ "faces": [
+  {
+   "id": "royal",
+   "group": "ساعات",
+   "name": "الدهبي",
+   "about": "مسننات ودولاب عم يدور",
+   "image": "img/royal_4.jpg",
+   "apk": "https://github.com/Mohamadkhiro/wujuhi/releases/download/faces/royal_4.apk",
+   "pkg": "com.wujuhi.app.watchfacepush.royal",
+   "version": 4,
+   "size": 3899274,
+   "sha256": "21b9f31ff0fc7e2ae84281cdf1df826b079697357c06dee9b8ca1d911e095715",
+   "token": "RH1/dLdds0GDmMzF9KLXhjE9YPiAxN5WDCvdmEhD7gw=:MS4wLjA="
+  }
+ ]
+}
