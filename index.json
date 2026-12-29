@@ -9,13 +9,13 @@
    "group": "Watches",
    "name": "Royal Gold",
    "about": "Gears and a turning balance wheel",
-   "image": "img/royal_4.jpg",
-   "apk": "https://github.com/Mohamadkhiro/wujuhi/releases/download/faces/royal_4.apk",
+   "image": "img/royal_5.jpg",
+   "apk": "https://github.com/Mohamadkhiro/wujuhi/releases/download/faces/royal_5.apk",
    "pkg": "com.wujuhi.app.watchfacepush.royal",
-   "version": 4,
-   "size": 4464522,
-   "sha256": "ce1bcd83d7225e80ba794f1448d837f3b5993626e84990235959ab5cba3d70a4",
-   "token": "WmbPilF30VpYsl2yzRF/JYhpzuqBq2HjQs2GVsFVNQY=:MS4wLjA="
+   "version": 5,
+   "size": 1875177,
+   "sha256": "aab03a8be4898ff3d28eae3b1f01487066fb2e3fe2afdf2a0df201393281faa2",
+   "token": "gYWtsz5mt1WcQFlECtMZMti3n+Pt1Wq08CDGsJJ2S0w=:MS4wLjA="
   },
   {
    "id": "gear",
