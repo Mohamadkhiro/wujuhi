@@ -11,6 +11,14 @@
     "Color",
     "Clothes"
    ]
+  },
+  "penguin": {
+   "name": "Penguins",
+   "about": "They walk in together, tap for more",
+   "axes": [
+    "Hat",
+    "Neck"
+   ]
   }
  },
  "faces": [
@@ -214,6 +222,168 @@
    "size": 4498026,
    "sha256": "7462e521c1fceabea5d57bd081a62b471951020cb3e562ef27c4a29c876d77b9",
    "token": "Ta39YnxTEf8Dq0w9nkzTW81KO4/T65SHpylvOfYDp/U=:MS4wLjA="
+  },
+  {
+   "id": "penguin_none_none",
+   "group": "Penguins",
+   "name": "Penguins",
+   "about": "They walk in together, tap for more",
+   "image": "img/penguin_none_none_1.jpg",
+   "apk": "https://github.com/Mohamadkhiro/wujuhi/releases/download/faces/penguin_none_none_1.apk",
+   "set": "penguin",
+   "pick": [
+    "None",
+    "None"
+   ],
+   "pkg": "com.wujuhi.app.watchfacepush.penguin_none_none",
+   "version": 1,
+   "size": 4313411,
+   "sha256": "e68c1e9e95f4335661540acb0bad0f3446643c35eaae620db5159b8d20823786",
+   "token": "D4ERL4K69meGadw2hZia3MM7I7QMsB4UOJzJaUsOGzU=:MS4wLjA="
+  },
+  {
+   "id": "penguin_none_scarf",
+   "group": "Penguins",
+   "name": "Penguins, scarf",
+   "about": "They walk in together, tap for more",
+   "image": "img/penguin_none_scarf_1.jpg",
+   "apk": "https://github.com/Mohamadkhiro/wujuhi/releases/download/faces/penguin_none_scarf_1.apk",
+   "set": "penguin",
+   "pick": [
+    "None",
+    "Scarf"
+   ],
+   "pkg": "com.wujuhi.app.watchfacepush.penguin_none_scarf",
+   "version": 1,
+   "size": 4501827,
+   "sha256": "d0ae610ec312ad07efb84ed803cd06a18139015fe14a84f273c4c0f6bc808af6",
+   "token": "gadUsWi/p9fLhDRjrORa1SN2VQD8OVvXNC1JDvwBmTA=:MS4wLjA="
+  },
+  {
+   "id": "penguin_none_bow",
+   "group": "Penguins",
+   "name": "Penguins, bow tie",
+   "about": "They walk in together, tap for more",
+   "image": "img/penguin_none_bow_1.jpg",
+   "apk": "https://github.com/Mohamadkhiro/wujuhi/releases/download/faces/penguin_none_bow_1.apk",
+   "set": "penguin",
+   "pick": [
+    "None",
+    "Bow tie"
+   ],
+   "pkg": "com.wujuhi.app.watchfacepush.penguin_none_bow",
+   "version": 1,
+   "size": 4452675,
+   "sha256": "29b459adec3266d773cc714be31228622fff078f8aba9a779643d32fd451eebe",
+   "token": "0SRMqY78VbvHU2i1zV+DJk+xBOfpon8yLAXHhBcvmY0=:MS4wLjA="
+  },
+  {
+   "id": "penguin_beanie_none",
+   "group": "Penguins",
+   "name": "Penguins, beanie",
+   "about": "They walk in together, tap for more",
+   "image": "img/penguin_beanie_none_1.jpg",
+   "apk": "https://github.com/Mohamadkhiro/wujuhi/releases/download/faces/penguin_beanie_none_1.apk",
+   "set": "penguin",
+   "pick": [
+    "Beanie",
+    "None"
+   ],
+   "pkg": "com.wujuhi.app.watchfacepush.penguin_beanie_none",
+   "version": 1,
+   "size": 4419907,
+   "sha256": "a76a8525f16fa2735df68c2304343d5657a56c397bdbb92606f2dbe9e04d94f6",
+   "token": "xL48S4q9ibwcRc/uKPRrXALnbB6GzaJkLcQyDP0IHvQ=:MS4wLjA="
+  },
+  {
+   "id": "penguin_beanie_scarf",
+   "group": "Penguins",
+   "name": "Penguins, beanie, scarf",
+   "about": "They walk in together, tap for more",
+   "image": "img/penguin_beanie_scarf_1.jpg",
+   "apk": "https://github.com/Mohamadkhiro/wujuhi/releases/download/faces/penguin_beanie_scarf_1.apk",
+   "set": "penguin",
+   "pick": [
+    "Beanie",
+    "Scarf"
+   ],
+   "pkg": "com.wujuhi.app.watchfacepush.penguin_beanie_scarf",
+   "version": 1,
+   "size": 4624707,
+   "sha256": "01456752e3cca0278f0b77dcab8dc72e6041509c32755737da26edcc09a375ad",
+   "token": "qTUUDKVGPydpP6nhZ3LGhkqowS6wMQdHI01LDx90VU8=:MS4wLjA="
+  },
+  {
+   "id": "penguin_beanie_bow",
+   "group": "Penguins",
+   "name": "Penguins, beanie, bow tie",
+   "about": "They walk in together, tap for more",
+   "image": "img/penguin_beanie_bow_1.jpg",
+   "apk": "https://github.com/Mohamadkhiro/wujuhi/releases/download/faces/penguin_beanie_bow_1.apk",
+   "set": "penguin",
+   "pick": [
+    "Beanie",
+    "Bow tie"
+   ],
+   "pkg": "com.wujuhi.app.watchfacepush.penguin_beanie_bow",
+   "version": 1,
+   "size": 4608323,
+   "sha256": "8a4d349b180e1a74a79b245ea10b9f9ecc3958458f04236cfcd386e05742469d",
+   "token": "+dDuURODRHLg7G6h6LQFj8TPtiRedZX0IYDKCvI4wyk=:MS4wLjA="
+  },
+  {
+   "id": "penguin_muffs_none",
+   "group": "Penguins",
+   "name": "Penguins, earmuffs",
+   "about": "They walk in together, tap for more",
+   "image": "img/penguin_muffs_none_1.jpg",
+   "apk": "https://github.com/Mohamadkhiro/wujuhi/releases/download/faces/penguin_muffs_none_1.apk",
+   "set": "penguin",
+   "pick": [
+    "Earmuffs",
+    "None"
+   ],
+   "pkg": "com.wujuhi.app.watchfacepush.penguin_muffs_none",
+   "version": 1,
+   "size": 4493635,
+   "sha256": "4a64eb04ce1117599462129f1b094062d0899472edbd58891ebd1a87f587d736",
+   "token": "pR34jAY5D8yyDAEzglGymCKotqr0ky2UrcDfTfO+LQI=:MS4wLjA="
+  },
+  {
+   "id": "penguin_muffs_scarf",
+   "group": "Penguins",
+   "name": "Penguins, earmuffs, scarf",
+   "about": "They walk in together, tap for more",
+   "image": "img/penguin_muffs_scarf_1.jpg",
+   "apk": "https://github.com/Mohamadkhiro/wujuhi/releases/download/faces/penguin_muffs_scarf_1.apk",
+   "set": "penguin",
+   "pick": [
+    "Earmuffs",
+    "Scarf"
+   ],
+   "pkg": "com.wujuhi.app.watchfacepush.penguin_muffs_scarf",
+   "version": 1,
+   "size": 4669763,
+   "sha256": "cb7a89fa7066e7ec359d1179229117dbb632997b597982b2c3c8bba1da0e392c",
+   "token": "NwpDCY3tEpxfeSrClXEWlaf+vWMymBCWC0hjdkibYsg=:MS4wLjA="
+  },
+  {
+   "id": "penguin_muffs_bow",
+   "group": "Penguins",
+   "name": "Penguins, earmuffs, bow tie",
+   "about": "They walk in together, tap for more",
+   "image": "img/penguin_muffs_bow_1.jpg",
+   "apk": "https://github.com/Mohamadkhiro/wujuhi/releases/download/faces/penguin_muffs_bow_1.apk",
+   "set": "penguin",
+   "pick": [
+    "Earmuffs",
+    "Bow tie"
+   ],
+   "pkg": "com.wujuhi.app.watchfacepush.penguin_muffs_bow",
+   "version": 1,
+   "size": 4641091,
+   "sha256": "58a87a71d2fe7674c2fed00741e846b7cb68e57c4f45e2a1d8ba016f3ffe13a2",
+   "token": "mmtYuLaWGHR+SSbXFiTRDc7Ql96bMb1Rf/+xwZp7H+A=:MS4wLjA="
   }
  ]
 }
