@@ -397,6 +397,32 @@
    "size": 8229546,
    "sha256": "f531c8e10cf18fc0f415613dc7fc9f9230f23b9f5b4522620abeff94e82a4b66",
    "token": "pkRlVzx2Y7q3eGIh1/RD0KzMktuMbn4pBqz72K/IYF8=:MS4wLjA="
+  },
+  {
+   "id": "malachite",
+   "group": "Jewellery",
+   "name": "Malachite",
+   "about": "Diamonds and emeralds, the light passes when you tap",
+   "image": "img/malachite_1.jpg",
+   "apk": "https://github.com/Mohamadkhiro/wujuhi/releases/download/faces/malachite_1.apk",
+   "pkg": "com.wujuhi.app.watchfacepush.malachite",
+   "version": 1,
+   "size": 3509532,
+   "sha256": "c0b7f874041a7ece85d5555c380d8f064922283ed4d29b902799a874d6e37349",
+   "token": "t8BKl53Ov0LJpOlurnbLzir33sraWUCQv2DOzHMAqDM=:MS4wLjA="
+  },
+  {
+   "id": "camellia",
+   "group": "Jewellery",
+   "name": "Camellia",
+   "about": "The flower opens, tap to see it again",
+   "image": "img/camellia_1.jpg",
+   "apk": "https://github.com/Mohamadkhiro/wujuhi/releases/download/faces/camellia_1.apk",
+   "pkg": "com.wujuhi.app.watchfacepush.camellia",
+   "version": 1,
+   "size": 5179229,
+   "sha256": "2f5cf351c97240d157613f4637648fc889b41a2c8d908869d83a627211fd2907",
+   "token": "Bueh7BrY9HG1/yb/whpQXjEroI1uvugq1pwr9MkFdj4=:MS4wLjA="
   }
  ]
 }
